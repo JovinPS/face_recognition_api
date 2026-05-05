@@ -1,0 +1,10 @@
+flask>=2.3.3
+insightface>=0.7.3
+qdrant-client>=1.6.0
+cx_oracle>=8.3.0
+opencv-python-headless>=4.8.0  # Using headless version for Docker
+numpy>=1.24.0
+gunicorn>=21.2.0
+python-dotenv>=1.0.0
+onnx==1.18.0
+onnxruntime==1.22.1
